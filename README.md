@@ -1,1 +1,1 @@
-# Repositorio-grupal2.0
+# Repositoriogrupal2.0
